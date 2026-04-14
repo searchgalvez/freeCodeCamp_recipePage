@@ -1,0 +1,29 @@
+https://codepen.io/searchgalvez/pen/XJjoBQd
+
+<!DOCTYPE html>
+<html lang = "en">
+  <head>
+    <title>Pizza recipe</title>
+    <meta charset = "UTF-8"></meta>
+  </head>
+  <body>
+    <h1>Pizza Recipe</h1>
+    <p>This will show you how to make a simple pizza</p>
+    <h2>Ingredients</h2>
+    <ul>
+      <li>dough</li>
+      <li>marinera sauce</li>
+      <li>cheese</li>
+      <li>pepperoni</li>
+    </ul>
+    <h2>Instructions</h2>
+    <ol>
+      <li>streach the dough to desired shape</li>
+      <li>add marinera sauce</li>
+      <li>add cheese</li>
+      <li>add pepperoni</li>
+      <li>cook pizza in over at 400f for 15 min</li>
+    </ol>
+    <img src = "https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg" alt = "Pizza image">
+  </body>
+</html>
